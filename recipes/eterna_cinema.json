@@ -1,0 +1,36 @@
+{
+  "recipe_name": "Eterna_Cinema",
+  "base_emulation": "Eterna",
+  "lut_path": null,
+  "color_adjustments": {
+    "white_balance": {
+      "kelvin": 5200,
+      "red_shift": 0,
+      "blue_shift": 2
+    },
+    "saturation": 0.75,
+    "highlight_tone": -2,
+    "shadow_tone": 3,
+    "contrast": 0.85,
+    "color_channels": {
+      "red": -1,
+      "orange": -1,
+      "yellow": 0,
+      "green": 0,
+      "cyan": 1,
+      "blue": 1,
+      "purple": 0
+    }
+  },
+  "grain": {
+    "enabled": false,
+    "strength": "weak",
+    "size": "small"
+  },
+  "metadata": {
+    "description": "Cinematic look with heavily muted colors and flat contrast. Designed for color grading in post. Based on Fujifilm's Eterna motion picture film simulation.",
+    "author": "FujiCore Community",
+    "source": "Fujifilm-Auto-Settings",
+    "tags": ["cinema", "flat", "grading", "video", "muted"]
+  }
+}

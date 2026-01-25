@@ -1,0 +1,36 @@
+{
+  "recipe_name": "Acros_Street",
+  "base_emulation": "Acros",
+  "lut_path": null,
+  "color_adjustments": {
+    "white_balance": {
+      "kelvin": 5500,
+      "red_shift": 0,
+      "blue_shift": 0
+    },
+    "saturation": 0.0,
+    "highlight_tone": 0,
+    "shadow_tone": 1,
+    "contrast": 1.15,
+    "color_channels": {
+      "red": 0,
+      "orange": 0,
+      "yellow": 0,
+      "green": 0,
+      "cyan": 0,
+      "blue": 0,
+      "purple": 0
+    }
+  },
+  "grain": {
+    "enabled": true,
+    "strength": "weak",
+    "size": "small"
+  },
+  "metadata": {
+    "description": "High contrast black and white for street photography. Based on Fujifilm Acros film simulation with enhanced contrast and fine grain. Perfect for documentary and urban scenes.",
+    "author": "FujiCore Community",
+    "source": "community",
+    "tags": ["black and white", "monochrome", "street", "documentary", "high contrast"]
+  }
+}

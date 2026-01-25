@@ -1,0 +1,15 @@
+# FujiCore-CLI Requirements
+# Core dependencies
+
+# Required
+numpy>=1.20.0
+Pillow>=9.0.0
+
+# Optional: Fallback RAW processing (when native engine unavailable)
+# rawpy>=0.18.0
+
+# Optional: Enhanced functionality
+# imageio>=2.25.0
+# tqdm>=4.65.0
+
+# Development dependencies (install with: pip install -r requirements-dev.txt)
