@@ -1,0 +1,36 @@
+{
+  "recipe_name": "Kodak_Portra_400",
+  "base_emulation": "Pro_Neg_Std",
+  "lut_path": "assets/luts/kodak_portra_400.cube",
+  "color_adjustments": {
+    "white_balance": {
+      "kelvin": 5600,
+      "red_shift": 1,
+      "blue_shift": 0
+    },
+    "saturation": 0.92,
+    "highlight_tone": -1,
+    "shadow_tone": 1,
+    "contrast": 0.98,
+    "color_channels": {
+      "red": 0,
+      "orange": 1,
+      "yellow": 0,
+      "green": 0,
+      "cyan": 0,
+      "blue": 0,
+      "purple": 0
+    }
+  },
+  "grain": {
+    "enabled": true,
+    "strength": "weak",
+    "size": "small"
+  },
+  "metadata": {
+    "description": "The gold standard for professional portrait photography. Natural, true-to-life skin tones with slightly warm highlights and neutral shadows.",
+    "author": "t3mujinpack",
+    "source": "t3mujinpack",
+    "tags": ["portrait", "professional", "natural", "skin tones"]
+  }
+}

@@ -1,0 +1,36 @@
+{
+  "recipe_name": "Classic_Cuban_Negative",
+  "base_emulation": "Classic_Chrome",
+  "lut_path": "assets/luts/fuji_classic_neg.cube",
+  "color_adjustments": {
+    "white_balance": {
+      "kelvin": 7000,
+      "red_shift": 3,
+      "blue_shift": -4
+    },
+    "saturation": 1.2,
+    "highlight_tone": -1,
+    "shadow_tone": 2,
+    "contrast": 1.05,
+    "color_channels": {
+      "red": 1,
+      "orange": 2,
+      "yellow": 0,
+      "green": -1,
+      "cyan": 0,
+      "blue": -2,
+      "purple": 0
+    }
+  },
+  "grain": {
+    "enabled": true,
+    "strength": "strong",
+    "size": "large"
+  },
+  "metadata": {
+    "description": "Warm, nostalgic look inspired by Classic Negative. Designed for the X-T20 to inject modern film simulation characteristics. Features lifted shadows, warm highlights, and pronounced grain.",
+    "author": "FujiCore Community",
+    "source": "community",
+    "tags": ["warm", "nostalgic", "portrait", "street"]
+  }
+}

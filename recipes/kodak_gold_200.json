@@ -1,0 +1,36 @@
+{
+  "recipe_name": "Kodak_Gold_200",
+  "base_emulation": "Provia",
+  "lut_path": "assets/luts/kodak_gold_200.cube",
+  "color_adjustments": {
+    "white_balance": {
+      "kelvin": 5800,
+      "red_shift": 2,
+      "blue_shift": -2
+    },
+    "saturation": 1.15,
+    "highlight_tone": 0,
+    "shadow_tone": 1,
+    "contrast": 1.0,
+    "color_channels": {
+      "red": 2,
+      "orange": 1,
+      "yellow": 1,
+      "green": 0,
+      "cyan": -1,
+      "blue": -1,
+      "purple": 0
+    }
+  },
+  "grain": {
+    "enabled": true,
+    "strength": "weak",
+    "size": "small"
+  },
+  "metadata": {
+    "description": "Classic consumer film emulation. Warm tones, moderate saturation, fine grain. Popular for everyday photography with that nostalgic film look.",
+    "author": "t3mujinpack",
+    "source": "t3mujinpack",
+    "tags": ["warm", "consumer", "everyday", "nostalgic"]
+  }
+}

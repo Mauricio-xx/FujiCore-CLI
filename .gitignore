@@ -1,0 +1,96 @@
+# FujiCore-CLI .gitignore
+
+# Build directories
+build/
+dist/
+*.egg-info/
+cmake-build-*/
+
+# Compiled files
+*.so
+*.pyd
+*.o
+*.a
+*.dylib
+__pycache__/
+*.py[cod]
+*$py.class
+.Python
+
+# Virtual environments
+venv/
+.venv/
+ENV/
+env/
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+.project
+.pydevproject
+.settings/
+
+# Testing
+.pytest_cache/
+.coverage
+htmlcov/
+.tox/
+.nox/
+
+# Distribution
+*.whl
+*.tar.gz
+
+# Temporary files
+*.tmp
+*.temp
+*.log
+
+# Output files (don't commit processed images)
+*.tiff
+*.tif
+*.jpg
+*.jpeg
+exports/
+output/
+
+# RAW files (too large for git)
+*.RAF
+*.raf
+*.DNG
+*.dng
+*.ARW
+*.arw
+*.CR2
+*.cr2
+*.CR3
+*.cr3
+*.NEF
+*.nef
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# Linux
+*~
+
+# Windows
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+
+# LUT files (downloaded separately)
+assets/luts/*.cube
+assets/luts/*.png
+!assets/luts/.gitkeep
+
+# Keep directory structure
+!assets/.gitkeep
+!assets/luts/.gitkeep
+!assets/profiles/.gitkeep
+!assets/curves/.gitkeep

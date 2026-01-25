@@ -1,0 +1,36 @@
+{
+  "recipe_name": "Kodak_Royal_Gold",
+  "base_emulation": "Velvia",
+  "lut_path": "assets/luts/kodak_royal_gold.cube",
+  "color_adjustments": {
+    "white_balance": {
+      "kelvin": 5500,
+      "red_shift": 1,
+      "blue_shift": -1
+    },
+    "saturation": 1.25,
+    "highlight_tone": -1,
+    "shadow_tone": 1,
+    "contrast": 1.08,
+    "color_channels": {
+      "red": 2,
+      "orange": 2,
+      "yellow": 1,
+      "green": 1,
+      "cyan": 0,
+      "blue": 0,
+      "purple": 1
+    }
+  },
+  "grain": {
+    "enabled": true,
+    "strength": "weak_large",
+    "size": "large"
+  },
+  "metadata": {
+    "description": "High saturation consumer film with punchy, vibrant colors. Great for landscapes and travel photography where you want colors to pop.",
+    "author": "t3mujinpack",
+    "source": "t3mujinpack",
+    "tags": ["vibrant", "saturated", "landscape", "travel"]
+  }
+}

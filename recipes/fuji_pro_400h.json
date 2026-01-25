@@ -1,0 +1,36 @@
+{
+  "recipe_name": "Fuji_Pro_400H",
+  "base_emulation": "Astia",
+  "lut_path": "assets/luts/fuji_pro_400h.cube",
+  "color_adjustments": {
+    "white_balance": {
+      "kelvin": 5400,
+      "red_shift": 0,
+      "blue_shift": 1
+    },
+    "saturation": 0.95,
+    "highlight_tone": -1,
+    "shadow_tone": 0,
+    "contrast": 0.95,
+    "color_channels": {
+      "red": -1,
+      "orange": 0,
+      "yellow": 0,
+      "green": 1,
+      "cyan": 1,
+      "blue": 1,
+      "purple": 0
+    }
+  },
+  "grain": {
+    "enabled": true,
+    "strength": "weak",
+    "size": "small"
+  },
+  "metadata": {
+    "description": "Professional portrait film with soft, pastel colors. Known for beautiful skin tones and subtle green-cyan shift. Perfect for weddings and portraits.",
+    "author": "t3mujinpack",
+    "source": "t3mujinpack",
+    "tags": ["portrait", "soft", "pastel", "wedding", "skin tones"]
+  }
+}
