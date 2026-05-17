@@ -20,11 +20,15 @@ logger = logging.getLogger(__name__)
 
 # Try to import native engine
 try:
-    import fujicore_native as native
+    from . import fujicore_native as native
     NATIVE_AVAILABLE = True
 except ImportError:
-    NATIVE_AVAILABLE = False
-    logger.warning("Native engine not available, using fallback mode")
+    try:
+        import fujicore_native as native
+        NATIVE_AVAILABLE = True
+    except ImportError:
+        NATIVE_AVAILABLE = False
+        logger.warning("Native engine not available, using fallback mode")
 
 
 @dataclass

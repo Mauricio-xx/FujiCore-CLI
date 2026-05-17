@@ -287,7 +287,7 @@ inline GrainParams createKodakPortra400Grain() {
     return params;
 }
 
-inline GrainParams createKodakTri-X400Grain() {
+inline GrainParams createKodakTriX400Grain() {
     GrainParams params;
     params.enabled = true;
     params.strength = GrainStrength::STRONG;

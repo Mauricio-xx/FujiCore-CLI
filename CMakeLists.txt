@@ -77,6 +77,7 @@ set(FUJICORE_HEADERS
 
 # Main library
 add_library(fujicore_engine STATIC ${FUJICORE_SOURCES} ${FUJICORE_HEADERS})
+set_target_properties(fujicore_engine PROPERTIES POSITION_INDEPENDENT_CODE ON)
 
 target_include_directories(fujicore_engine PUBLIC
     ${CMAKE_CURRENT_SOURCE_DIR}/src/engine

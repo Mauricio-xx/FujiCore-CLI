@@ -14,6 +14,7 @@
 #include "../common/color_profiles.hpp"
 #include <cmath>
 #include <algorithm>
+#include <stdexcept>
 
 namespace fujicore {
 namespace demosaic {
