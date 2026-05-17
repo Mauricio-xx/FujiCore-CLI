@@ -25,9 +25,6 @@
 #include <memory>
 #include <functional>
 
-// Forward declaration for LibRaw (included in implementation)
-struct libraw_data_t;
-
 namespace fujicore {
 
 /**
@@ -114,6 +111,10 @@ public:
     const RAWMetadata& getMetadata() const;
 
 private:
+    void applyWhiteBalance();
+    void applyColorTransform();
+    void applySaturation();
+
     struct Impl;
     std::unique_ptr<Impl> impl_;
 };

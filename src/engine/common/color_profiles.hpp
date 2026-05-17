@@ -9,6 +9,7 @@
 #define FUJICORE_COLOR_PROFILES_HPP
 
 #include "types.hpp"
+#include <cmath>
 
 namespace fujicore {
 namespace profiles {
@@ -199,7 +200,7 @@ struct FilmSimulationBase {
 };
 
 // Classic Chrome - Muted, documentary look
-constexpr FilmSimulationBase CLASSIC_CHROME = {
+inline const FilmSimulationBase CLASSIC_CHROME = {
     "Classic Chrome",
     0.85f,      // Reduced saturation
     1.10f,      // Slightly higher contrast
@@ -209,7 +210,7 @@ constexpr FilmSimulationBase CLASSIC_CHROME = {
 };
 
 // Classic Negative - Warm, nostalgic (emulated for X-T20)
-constexpr FilmSimulationBase CLASSIC_NEGATIVE = {
+inline const FilmSimulationBase CLASSIC_NEGATIVE = {
     "Classic Negative",
     0.90f,      // Slightly reduced saturation
     1.15f,      // Higher contrast
@@ -219,7 +220,7 @@ constexpr FilmSimulationBase CLASSIC_NEGATIVE = {
 };
 
 // Provia/Standard - Neutral, balanced
-constexpr FilmSimulationBase PROVIA = {
+inline const FilmSimulationBase PROVIA = {
     "Provia/Standard",
     1.0f,       // Natural saturation
     1.0f,       // Natural contrast
@@ -229,7 +230,7 @@ constexpr FilmSimulationBase PROVIA = {
 };
 
 // Velvia/Vivid - High saturation, landscape
-constexpr FilmSimulationBase VELVIA = {
+inline const FilmSimulationBase VELVIA = {
     "Velvia/Vivid",
     1.25f,      // Boosted saturation
     1.15f,      // Higher contrast
@@ -239,7 +240,7 @@ constexpr FilmSimulationBase VELVIA = {
 };
 
 // Astia/Soft - Portrait-optimized
-constexpr FilmSimulationBase ASTIA = {
+inline const FilmSimulationBase ASTIA = {
     "Astia/Soft",
     0.95f,      // Slightly reduced saturation
     0.90f,      // Lower contrast
@@ -249,7 +250,7 @@ constexpr FilmSimulationBase ASTIA = {
 };
 
 // Pro Neg Hi - High contrast portrait
-constexpr FilmSimulationBase PRO_NEG_HI = {
+inline const FilmSimulationBase PRO_NEG_HI = {
     "Pro Neg Hi",
     0.88f,      // Reduced saturation
     1.12f,      // Higher contrast
@@ -259,7 +260,7 @@ constexpr FilmSimulationBase PRO_NEG_HI = {
 };
 
 // Pro Neg Std - Standard portrait
-constexpr FilmSimulationBase PRO_NEG_STD = {
+inline const FilmSimulationBase PRO_NEG_STD = {
     "Pro Neg Std",
     0.92f,      // Reduced saturation
     0.95f,      // Slightly lower contrast
@@ -269,7 +270,7 @@ constexpr FilmSimulationBase PRO_NEG_STD = {
 };
 
 // Acros - B&W with fine grain
-constexpr FilmSimulationBase ACROS = {
+inline const FilmSimulationBase ACROS = {
     "Acros",
     0.0f,       // Monochrome
     1.08f,      // Slightly higher contrast
@@ -279,7 +280,7 @@ constexpr FilmSimulationBase ACROS = {
 };
 
 // Eterna - Cinema, muted
-constexpr FilmSimulationBase ETERNA = {
+inline const FilmSimulationBase ETERNA = {
     "Eterna",
     0.75f,      // Low saturation
     0.85f,      // Low contrast
